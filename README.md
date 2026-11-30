@@ -19,7 +19,6 @@
     <img src="https://img.shields.io/badge/C++-1572B8?style=for-the-badge&logo=c++&logoColor=white" alt="C++" />
     <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
     <img src="https://img.shields.io/badge/TypeScript-1572B6?style=for-the-badge&logo=typescript&logoColor=black" alt="TypeScript" />
-    <img src="https://img.shields.io/badge/TypeScript-1572B6?style=for-the-badge&logo=typescript&logoColor=black" alt="TypeScript" />
 </p>
 
 ---
